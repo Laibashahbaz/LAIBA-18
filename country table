@@ -1,0 +1,21 @@
+CREATE TABLE countries (
+    country_id NUMBER PRIMARY KEY,
+    country_name VARCHAR2(100),
+    capital VARCHAR2(100),
+    population NUMBER,
+    continent VARCHAR2(50)
+);
+INSERT INTO countries (country_id, country_name, capital, population, continent)
+VALUES (1, 'Pakistan', 'Islamabad', 240000000, 'Asia');
+
+INSERT INTO countries (country_id, country_name, capital, population, continent)
+VALUES (2, 'United States', 'Washington D.C.', 331000000, 'North America');
+
+INSERT INTO countries (country_id, country_name, capital, population, continent)
+VALUES (3, 'United Kingdom', 'London', 67000000, 'Europe');
+
+INSERT INTO countries (country_id, country_name, capital, population, continent)
+VALUES (4, 'China', 'Beijing', 1412000000, 'Asia');
+
+INSERT INTO countries (country_id, country_name, capital, population, continent)
+VALUES (5, 'Australia', 'Canberra', 26000000, 'Oceania');
